@@ -5,7 +5,7 @@ _Last updated: 2026-12-10_
 ## Scope agreed
 Phase 1 (now): study materials and revision notes for Unit IV Indian Polity.
 Phase 2 (after question papers are supplied): PYQ database, analysis, and note updates.
-Not started: MCQ sets, website, PDF generation.
+Not started: website, PDF generation.
 
 ## Syllabus checklist (Unit IV)
 "Done" = English notes + Tanglish + key facts + revision box + flashcards written. Not yet: PYQ mapping.
@@ -55,7 +55,7 @@ Not started: MCQ sets, website, PDF generation.
 - `python tests/check_mcq.py` – passes (149 questions: 4 distinct options, valid answer, explanation, all topics covered, shuffle keeps correct answer, scoring tested with perfect and mixed responses; negative marking 1/3 is an assumption – edit `NEGATIVE_MARK` in `scripts/mcq_lib.py` to match the notification).
 
 ## Known limits
-- MCQs are **model questions**, not PYQs; difficulty is mostly easy/medium; 2 hard. 6-8 questions per topic – more are needed for full coverage.
+- MCQs are **model questions**, not PYQs; difficulty is mostly easy/medium; 2 hard. 5–10 questions per topic – more are needed for full coverage.
 - Facts were written from memory, **not yet cross-checked against the Constitution text or official sources**. Items marked *(verify)* in the notes need checking. Run a verification pass before relying on any number for exams.
 - Current affairs file covers only items up to my knowledge; it needs your dated sources.
 - Mind map uses Mermaid text, not an interactive diagram.
