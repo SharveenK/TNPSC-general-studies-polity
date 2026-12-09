@@ -1,0 +1,246 @@
+{
+ "id": "mock_01",
+ "type": "model",
+ "questions": [
+  {
+   "id": "M03-02",
+   "type": "model",
+   "topic": "03_salient_features",
+   "question": "Concurrent List in the Indian Constitution is borrowed from:",
+   "options": [
+    "South Africa",
+    "Britain",
+    "Canada",
+    "Australia"
+   ],
+   "answer": 3,
+   "explanation": "Australia. Canada gave strong Centre and residuary powers.",
+   "article": "7th Schedule",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M08-02",
+   "type": "model",
+   "topic": "08_dpsp",
+   "question": "Which Article provides for a Uniform Civil Code?",
+   "options": [
+    "Article 48",
+    "Article 50",
+    "Article 44",
+    "Article 40"
+   ],
+   "answer": 2,
+   "explanation": "Art 44.",
+   "article": "Art 44",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M04-03",
+   "type": "model",
+   "topic": "04_union_state_ut",
+   "question": "Special status for the NCT of Delhi was provided by which Amendment?",
+   "options": [
+    "73rd",
+    "74th",
+    "69th",
+    "61st"
+   ],
+   "answer": 2,
+   "explanation": "69th Amendment 1991 – Art 239AA.",
+   "article": "Art 239AA",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M21-01",
+   "type": "model",
+   "topic": "21_political_parties",
+   "question": "Political parties are registered with the Election Commission under:",
+   "options": [
+    "Section 8, RPA 1951",
+    "Section 29A, RPA 1951",
+    "Article 324(5)",
+    "10th Schedule"
+   ],
+   "answer": 1,
+   "explanation": "Section 29A of the Representation of the People Act 1951.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M14-05",
+   "type": "model",
+   "topic": "14_federalism_centre_state",
+   "question": "The Finance Commission is appointed under:",
+   "options": [
+    "Article 280",
+    "Article 293",
+    "Article 275",
+    "Article 266"
+   ],
+   "answer": 0,
+   "explanation": "Art 280, every five years.",
+   "article": "Art 280",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M06-08",
+   "type": "model",
+   "topic": "06_fundamental_rights",
+   "question": "Article 17 deals with:",
+   "options": [
+    "Right against forced labour",
+    "Abolition of titles",
+    "Equality of opportunity",
+    "Abolition of untouchability"
+   ],
+   "answer": 3,
+   "explanation": "Art 17 abolishes untouchability; Art 18 abolishes titles.",
+   "article": "Art 17",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M15-05",
+   "type": "model",
+   "topic": "15_elections",
+   "question": "Preparation of electoral rolls and delimitation are governed by:",
+   "options": [
+    "Representation of the People Act 1950",
+    "Delimitation Act 1952 only",
+    "Representation of the People Act 1951",
+    "Election Commission Act 1991"
+   ],
+   "answer": 0,
+   "explanation": "RPA 1950: rolls and delimitation; RPA 1951: conduct of elections.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M14-04",
+   "type": "model",
+   "topic": "14_federalism_centre_state",
+   "question": "The Rajamannar Committee on Centre–State relations was set up in:",
+   "options": [
+    "West Bengal",
+    "Punjab",
+    "Kerala",
+    "Tamil Nadu"
+   ],
+   "answer": 3,
+   "explanation": "Set up by the Tamil Nadu government in 1969.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M21-03",
+   "type": "model",
+   "topic": "21_political_parties",
+   "question": "The AIADMK was founded in:",
+   "options": [
+    "1949",
+    "1967",
+    "1989",
+    "1972"
+   ],
+   "answer": 3,
+   "explanation": "1972 by M. G. Ramachandran.",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M15-03",
+   "type": "model",
+   "topic": "15_elections",
+   "question": "The NOTA option was introduced following the Supreme Court judgment in:",
+   "options": [
+    "PUCL v. Union of India",
+    "Indra Sawhney v. Union",
+    "ADR v. Union of India",
+    "Lily Thomas v. Union of India"
+   ],
+   "answer": 0,
+   "explanation": "PUCL (2013).",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M21-05",
+   "type": "model",
+   "topic": "21_political_parties",
+   "question": "The Electoral Bonds scheme was struck down by the Supreme Court in:",
+   "options": [
+    "2024",
+    "2022",
+    "2018",
+    "2025"
+   ],
+   "answer": 0,
+   "explanation": "February 2024.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M02-05",
+   "type": "model",
+   "topic": "02_preamble",
+   "question": "The Preamble is based on which document?",
+   "options": [
+    "Objectives Resolution",
+    "Nehru Report",
+    "Cabinet Mission Plan",
+    "GoI Act 1935"
+   ],
+   "answer": 0,
+   "explanation": "It is based on Nehru's Objectives Resolution.",
+   "article": "Preamble",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M01-08",
+   "type": "model",
+   "topic": "01_constitution_making",
+   "question": "Which Act established the Federal Court of India?",
+   "options": [
+    "Indian Independence Act 1947",
+    "Government of India Act 1935",
+    "Government of India Act 1919",
+    "Cabinet Mission Plan"
+   ],
+   "answer": 1,
+   "explanation": "The 1935 Act provided for the Federal Court (set up in 1937).",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M18-03",
+   "type": "model",
+   "topic": "18_rti",
+   "question": "The maximum penalty on a PIO under Section 20 is:",
+   "options": [
+    "₹25,000",
+    "₹10,000",
+    "₹5,000",
+    "₹50,000"
+   ],
+   "answer": 0,
+   "explanation": "₹250 per day up to ₹25,000.",
+   "article": "RTI s.20",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M07-05",
+   "type": "model",
+   "topic": "07_fundamental_duties",
+   "question": "Which of these is a Fundamental Duty?",
+   "options": [
+    "To join the armed forces",
+    "To pay taxes",
+    "To develop scientific temper and humanism",
+    "To vote in elections"
+   ],
+   "answer": 2,
+   "explanation": "Art 51A(h). Paying taxes and voting are not listed.",
+   "article": "Art 51A(h)",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "id": "mock_02",
+ "type": "model",
+ "questions": [
+  {
+   "id": "M19-04",
+   "type": "model",
+   "topic": "19_women_empowerment",
+   "question": "Maternity leave was increased to 26 weeks by the Maternity Benefit (Amendment) Act of:",
+   "options": [
+    "2005",
+    "2021",
+    "2010",
+    "2017"
+   ],
+   "answer": 3,
+   "explanation": "2017.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M15-08",
+   "type": "model",
+   "topic": "15_elections",
+   "question": "The Election Commission has been a multi-member body since:",
+   "options": [
+    "1993",
+    "1989",
+    "1950",
+    "2003"
+   ],
+   "answer": 0,
+   "explanation": "Since October 1993 (CEC + 2 ECs).",
+   "article": "Art 324",
+   "difficulty": "hard"
+  },
+  {
+   "id": "M09-01",
+   "type": "model",
+   "topic": "09_union_executive",
+   "question": "The minimum age to be eligible for election as President is:",
+   "options": [
+    "40",
+    "30",
+    "25",
+    "35"
+   ],
+   "answer": 3,
+   "explanation": "Art 58: 35 years.",
+   "article": "Art 58",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M06-03",
+   "type": "model",
+   "topic": "06_fundamental_rights",
+   "question": "Right to Education for children aged 6–14 is under:",
+   "options": [
+    "Article 51A",
+    "Article 21A",
+    "Article 24",
+    "Article 45"
+   ],
+   "answer": 1,
+   "explanation": "Art 21A, inserted by the 86th Amendment 2002.",
+   "article": "Art 21A",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M05-06",
+   "type": "model",
+   "topic": "05_citizenship",
+   "question": "Under the Citizenship Act 1955, naturalisation generally requires residence in India for:",
+   "options": [
+    "5 years",
+    "14 years",
+    "7 years",
+    "11 years"
+   ],
+   "answer": 3,
+   "explanation": "11 years (reduced to 5 for the CAA 2019 categories).",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M10-07",
+   "type": "model",
+   "topic": "10_union_legislature",
+   "question": "The Estimates Committee consists of:",
+   "options": [
+    "15 members from Lok Sabha",
+    "30 members from Lok Sabha only",
+    "22 members from both Houses",
+    "30 members from both Houses"
+   ],
+   "answer": 1,
+   "explanation": "30 members, all from Lok Sabha.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M17-07",
+   "type": "model",
+   "topic": "17_corruption_lokpal",
+   "question": "The Prevention of Corruption Act, 1988 was amended in 2018 to:",
+   "options": [
+    "Set up CVC",
+    "Create Lokpal",
+    "Abolish CBI",
+    "Make giving of bribes an offence"
+   ],
+   "answer": 3,
+   "explanation": "2018 amendment criminalised bribe-giving.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M05-05",
+   "type": "model",
+   "topic": "05_citizenship",
+   "question": "The Citizenship (Amendment) Act 2019 covers migrants from:",
+   "options": [
+    "Sri Lanka, Nepal, Bhutan",
+    "Afghanistan, Bangladesh, Pakistan",
+    "Myanmar, China, Pakistan",
+    "Bangladesh, Nepal, Afghanistan"
+   ],
+   "answer": 1,
+   "explanation": "Persecuted minorities from Afghanistan, Bangladesh, Pakistan who entered by 31 Dec 2014.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M04-03",
+   "type": "model",
+   "topic": "04_union_state_ut",
+   "question": "Special status for the NCT of Delhi was provided by which Amendment?",
+   "options": [
+    "73rd",
+    "74th",
+    "61st",
+    "69th"
+   ],
+   "answer": 3,
+   "explanation": "69th Amendment 1991 – Art 239AA.",
+   "article": "Art 239AA",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M16-04",
+   "type": "model",
+   "topic": "16_judiciary_rule_of_law",
+   "question": "Which Article gives High Courts the power to issue writs?",
+   "options": [
+    "Article 226",
+    "Article 32",
+    "Article 136",
+    "Article 227"
+   ],
+   "answer": 0,
+   "explanation": "Art 226 (wider than Art 32).",
+   "article": "Art 226",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M19-01",
+   "type": "model",
+   "topic": "19_women_empowerment",
+   "question": "Which Article permits special provisions for women and children?",
+   "options": [
+    "Article 16(4)",
+    "Article 21A",
+    "Article 46",
+    "Article 15(3)"
+   ],
+   "answer": 3,
+   "explanation": "Art 15(3).",
+   "article": "Art 15(3)",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M02-05",
+   "type": "model",
+   "topic": "02_preamble",
+   "question": "The Preamble is based on which document?",
+   "options": [
+    "GoI Act 1935",
+    "Nehru Report",
+    "Cabinet Mission Plan",
+    "Objectives Resolution"
+   ],
+   "answer": 3,
+   "explanation": "It is based on Nehru's Objectives Resolution.",
+   "article": "Preamble",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M09-06",
+   "type": "model",
+   "topic": "09_union_executive",
+   "question": "The Council of Ministers is collectively responsible to:",
+   "options": [
+    "The Supreme Court",
+    "The Lok Sabha",
+    "The Rajya Sabha",
+    "The President"
+   ],
+   "answer": 1,
+   "explanation": "Art 75(3).",
+   "article": "Art 75(3)",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M09-02",
+   "type": "model",
+   "topic": "09_union_executive",
+   "question": "The President is elected by:",
+   "options": [
+    "Direct vote of citizens",
+    "All members of Parliament",
+    "Members of Lok Sabha only",
+    "Elected members of Parliament and State Assemblies"
+   ],
+   "answer": 3,
+   "explanation": "Electoral college of elected members of both Houses and State Assemblies (incl. Delhi, Puducherry).",
+   "article": "Art 54",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M02-03",
+   "type": "model",
+   "topic": "02_preamble",
+   "question": "The ideal of 'Justice – social, economic and political' in the Preamble is borrowed from:",
+   "options": [
+    "French Revolution",
+    "Russian Revolution",
+    "American Revolution",
+    "Irish Constitution"
+   ],
+   "answer": 1,
+   "explanation": "Justice from the Russian Revolution; liberty, equality, fraternity from the French Revolution.",
+   "article": "Preamble",
+   "difficulty": "medium"
+  }
+ ]
+}

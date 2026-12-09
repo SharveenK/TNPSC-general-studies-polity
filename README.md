@@ -12,13 +12,16 @@ Current module: **Unit IV – Indian Polity** (15 questions).
 | `study_materials/complete_notes/` | Generated single-file master notes |
 | `data/references/` | Comparison tables, landmark cases, committees |
 | `revision/` | Flashcards (JSON), last-minute sheet, timelines, mnemonics, mind map |
+| `mcq/` | 149 model MCQs by topic, answer sheets, 5 mock tests |
 | `pyq/` | PYQ intake rules and schema (database empty until papers are supplied) |
 | `scripts/`, `tests/` | Build and content-check scripts |
 
 ## Commands
 ```
 python scripts/build_complete_notes.py   # regenerate master notes
-python tests/check_content.py            # integrity checks
+python tests/check_content.py            # notes/flashcards integrity
+python tests/check_mcq.py                # MCQ validation and scoring tests
+python scripts/build_mock_tests.py       # rebuild answer sheets and mock tests
 ```
 
 See `PROJECT_STATUS.md` for what is done and what is pending.

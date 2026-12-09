@@ -1,0 +1,246 @@
+{
+ "id": "mock_03",
+ "type": "model",
+ "questions": [
+  {
+   "id": "M18-04",
+   "type": "model",
+   "topic": "18_rti",
+   "question": "Exemptions from disclosure are listed in which Section of the RTI Act?",
+   "options": [
+    "Section 6",
+    "Section 20",
+    "Section 4",
+    "Section 8"
+   ],
+   "answer": 3,
+   "explanation": "Section 8; Section 4 is proactive disclosure.",
+   "article": "RTI s.8",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M21-02",
+   "type": "model",
+   "topic": "21_political_parties",
+   "question": "The DMK was founded in 1949 by:",
+   "options": [
+    "E. V. Ramasamy",
+    "C. N. Annadurai",
+    "M. G. Ramachandran",
+    "M. Karunanidhi"
+   ],
+   "answer": 1,
+   "explanation": "C. N. Annadurai.",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M14-01",
+   "type": "model",
+   "topic": "14_federalism_centre_state",
+   "question": "Residuary powers of legislation are vested in:",
+   "options": [
+    "Parliament",
+    "Supreme Court",
+    "Inter-State Council",
+    "States"
+   ],
+   "answer": 0,
+   "explanation": "Art 248.",
+   "article": "Art 248",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M09-01",
+   "type": "model",
+   "topic": "09_union_executive",
+   "question": "The minimum age to be eligible for election as President is:",
+   "options": [
+    "35",
+    "30",
+    "40",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "Art 58: 35 years.",
+   "article": "Art 58",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M17-02",
+   "type": "model",
+   "topic": "17_corruption_lokpal",
+   "question": "The Lokpal consists of a Chairperson and not more than how many members?",
+   "options": [
+    "10",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "Up to 8 members, 50% judicial.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M16-07",
+   "type": "model",
+   "topic": "16_judiciary_rule_of_law",
+   "question": "Public Interest Litigation in India began with the case of:",
+   "options": [
+    "Maneka Gandhi",
+    "Shah Bano",
+    "Hussainara Khatoon",
+    "Golaknath"
+   ],
+   "answer": 2,
+   "explanation": "Hussainara Khatoon v. State of Bihar (1979).",
+   "article": "Art 32",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M20-03",
+   "type": "model",
+   "topic": "20_consumer_human_rights",
+   "question": "National Consumer Day is observed on:",
+   "options": [
+    "10 December",
+    "12 October",
+    "15 March",
+    "24 December"
+   ],
+   "answer": 3,
+   "explanation": "24 December. 15 March is World Consumer Rights Day.",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M16-09",
+   "type": "model",
+   "topic": "16_judiciary_rule_of_law",
+   "question": "Law declared by the Supreme Court is binding on all courts under:",
+   "options": [
+    "Article 141",
+    "Article 142",
+    "Article 129",
+    "Article 137"
+   ],
+   "answer": 0,
+   "explanation": "Art 141.",
+   "article": "Art 141",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M15-04",
+   "type": "model",
+   "topic": "15_elections",
+   "question": "EVMs were first used on an experimental basis in which State (1982)?",
+   "options": [
+    "Delhi",
+    "Gujarat",
+    "Kerala",
+    "Tamil Nadu"
+   ],
+   "answer": 2,
+   "explanation": "Paravur constituency, Kerala.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M01-07",
+   "type": "model",
+   "topic": "01_constitution_making",
+   "question": "The original Constitution contained:",
+   "options": [
+    "395 Articles, 25 Parts, 12 Schedules",
+    "370 Articles, 20 Parts, 8 Schedules",
+    "395 Articles, 22 Parts, 8 Schedules",
+    "448 Articles, 25 Parts, 12 Schedules"
+   ],
+   "answer": 2,
+   "explanation": "The 1950 text had 395 Articles, 22 Parts and 8 Schedules.",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M13-01",
+   "type": "model",
+   "topic": "13_local_government",
+   "question": "The 73rd Constitutional Amendment relates to:",
+   "options": [
+    "Panchayati Raj",
+    "Cooperative societies",
+    "Delhi",
+    "Municipalities"
+   ],
+   "answer": 0,
+   "explanation": "Part IX, Art 243–243O.",
+   "article": "Art 243",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M03-03",
+   "type": "model",
+   "topic": "03_salient_features",
+   "question": "Fundamental Duties were inspired by the Constitution of:",
+   "options": [
+    "Japan",
+    "France",
+    "USSR",
+    "USA"
+   ],
+   "answer": 2,
+   "explanation": "Fundamental Duties – USSR.",
+   "article": "Art 51A",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M17-05",
+   "type": "model",
+   "topic": "17_corruption_lokpal",
+   "question": "Who recommended the creation of Lokpal and Lokayukta in 1966?",
+   "options": [
+    "First Administrative Reforms Commission",
+    "Sarkaria Commission",
+    "Law Commission",
+    "Second ARC"
+   ],
+   "answer": 0,
+   "explanation": "First ARC (Morarji Desai).",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M18-05",
+   "type": "model",
+   "topic": "18_rti",
+   "question": "The second appeal under the RTI Act lies with the:",
+   "options": [
+    "Information Commission",
+    "High Court",
+    "District Collector",
+    "Lok Adalat"
+   ],
+   "answer": 0,
+   "explanation": "Central/State Information Commission.",
+   "article": "RTI s.19",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M16-08",
+   "type": "model",
+   "topic": "16_judiciary_rule_of_law",
+   "question": "The Madras High Court was established in:",
+   "options": [
+    "1862",
+    "1892",
+    "1802",
+    "1947"
+   ],
+   "answer": 0,
+   "explanation": "1862 (with Calcutta and Bombay).",
+   "article": "Art 214",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "id": "mock_05",
+ "type": "model",
+ "questions": [
+  {
+   "id": "M17-07",
+   "type": "model",
+   "topic": "17_corruption_lokpal",
+   "question": "The Prevention of Corruption Act, 1988 was amended in 2018 to:",
+   "options": [
+    "Abolish CBI",
+    "Create Lokpal",
+    "Make giving of bribes an offence",
+    "Set up CVC"
+   ],
+   "answer": 2,
+   "explanation": "2018 amendment criminalised bribe-giving.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M15-03",
+   "type": "model",
+   "topic": "15_elections",
+   "question": "The NOTA option was introduced following the Supreme Court judgment in:",
+   "options": [
+    "PUCL v. Union of India",
+    "Indra Sawhney v. Union",
+    "Lily Thomas v. Union of India",
+    "ADR v. Union of India"
+   ],
+   "answer": 0,
+   "explanation": "PUCL (2013).",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M20-02",
+   "type": "model",
+   "topic": "20_consumer_human_rights",
+   "question": "The three-tier consumer disputes redressal agencies are:",
+   "options": [
+    "Local, High and Supreme Courts",
+    "Panchayat, District and National Courts",
+    "Taluk, District and State Commissions",
+    "District, State and National Commissions"
+   ],
+   "answer": 3,
+   "explanation": "District, State, National (NCDRC).",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M15-06",
+   "type": "model",
+   "topic": "15_elections",
+   "question": "Elections to Panchayats and Municipalities are conducted by:",
+   "options": [
+    "Finance Commission",
+    "State Election Commission",
+    "Election Commission of India",
+    "UPSC"
+   ],
+   "answer": 1,
+   "explanation": "Art 243K and 243ZA.",
+   "article": "Art 243K",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M21-05",
+   "type": "model",
+   "topic": "21_political_parties",
+   "question": "The Electoral Bonds scheme was struck down by the Supreme Court in:",
+   "options": [
+    "2022",
+    "2018",
+    "2025",
+    "2024"
+   ],
+   "answer": 3,
+   "explanation": "February 2024.",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M11-04",
+   "type": "model",
+   "topic": "11_state_executive",
+   "question": "The minimum strength of a State Council of Ministers (91st Amendment) is:",
+   "options": [
+    "20",
+    "15",
+    "10",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "Max 15% of Assembly, minimum 12.",
+   "article": "Art 164(1A)",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M13-07",
+   "type": "model",
+   "topic": "13_local_government",
+   "question": "Elections to Panchayats are conducted by the:",
+   "options": [
+    "State Election Commission",
+    "Governor",
+    "District Collector",
+    "Election Commission of India"
+   ],
+   "answer": 0,
+   "explanation": "Art 243K.",
+   "article": "Art 243K",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M20-05",
+   "type": "model",
+   "topic": "20_consumer_human_rights",
+   "question": "The Universal Declaration of Human Rights was adopted on:",
+   "options": [
+    "10 December 1948",
+    "12 October 1993",
+    "24 October 1945",
+    "26 January 1950"
+   ],
+   "answer": 0,
+   "explanation": "10 December 1948 (Human Rights Day).",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M07-02",
+   "type": "model",
+   "topic": "07_fundamental_duties",
+   "question": "The 11th Fundamental Duty relates to:",
+   "options": [
+    "Safeguarding public property",
+    "Protecting environment",
+    "Education of children aged 6–14",
+    "Scientific temper"
+   ],
+   "answer": 2,
+   "explanation": "Art 51A(k), 86th Amendment 2002.",
+   "article": "Art 51A(k)",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M18-02",
+   "type": "model",
+   "topic": "18_rti",
+   "question": "The PIO must provide information within:",
+   "options": [
+    "30 days",
+    "15 days",
+    "60 days",
+    "45 days"
+   ],
+   "answer": 0,
+   "explanation": "30 days (48 hours for life or liberty).",
+   "article": "RTI s.7",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M05-04",
+   "type": "model",
+   "topic": "05_citizenship",
+   "question": "India provides:",
+   "options": [
+    "State citizenship",
+    "Single citizenship",
+    "Optional dual citizenship",
+    "Dual citizenship"
+   ],
+   "answer": 1,
+   "explanation": "Single citizenship (from Britain).",
+   "article": "Part II",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M12-04",
+   "type": "model",
+   "topic": "12_state_legislature",
+   "question": "The maximum strength of a Legislative Council is:",
+   "options": [
+    "One-third of the Assembly",
+    "One-fourth of the Assembly",
+    "Equal to the Assembly",
+    "One-half of the Assembly"
+   ],
+   "answer": 0,
+   "explanation": "Not more than ⅓ of Assembly, and not less than 40.",
+   "article": "Art 171",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M14-03",
+   "type": "model",
+   "topic": "14_federalism_centre_state",
+   "question": "Which Article provides for the GST Council?",
+   "options": [
+    "Article 246A",
+    "Article 268",
+    "Article 279A",
+    "Article 280"
+   ],
+   "answer": 2,
+   "explanation": "Art 279A, by the 101st Amendment 2016.",
+   "article": "Art 279A",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M08-05",
+   "type": "model",
+   "topic": "08_dpsp",
+   "question": "Which DPSP is Gandhian in nature?",
+   "options": [
+    "Promotion of international peace",
+    "Organisation of village panchayats",
+    "Uniform Civil Code",
+    "Equal pay for equal work"
+   ],
+   "answer": 1,
+   "explanation": "Art 40 village panchayats is Gandhian.",
+   "article": "Art 40",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M02-02",
+   "type": "model",
+   "topic": "02_preamble",
+   "question": "Which case held that the Preamble is part of the Constitution?",
+   "options": [
+    "Golaknath case",
+    "Berubari Union case",
+    "Shankari Prasad case",
+    "Kesavananda Bharati case"
+   ],
+   "answer": 3,
+   "explanation": "Kesavananda Bharati (1973) reversed the Berubari view.",
+   "article": "Preamble",
+   "difficulty": "easy"
+  }
+ ]
+}

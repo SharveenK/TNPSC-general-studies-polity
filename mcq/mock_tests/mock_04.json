@@ -1,0 +1,246 @@
+{
+ "id": "mock_04",
+ "type": "model",
+ "questions": [
+  {
+   "id": "M15-08",
+   "type": "model",
+   "topic": "15_elections",
+   "question": "The Election Commission has been a multi-member body since:",
+   "options": [
+    "2003",
+    "1989",
+    "1950",
+    "1993"
+   ],
+   "answer": 3,
+   "explanation": "Since October 1993 (CEC + 2 ECs).",
+   "article": "Art 324",
+   "difficulty": "hard"
+  },
+  {
+   "id": "M04-07",
+   "type": "model",
+   "topic": "04_union_state_ut",
+   "question": "The present number of Union Territories in India is:",
+   "options": [
+    "9",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "8 UTs after 2019–2020 changes (J&K, Ladakh, and the merged Dadra & Nagar Haveli and Daman & Diu).",
+   "article": "-",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M20-03",
+   "type": "model",
+   "topic": "20_consumer_human_rights",
+   "question": "National Consumer Day is observed on:",
+   "options": [
+    "10 December",
+    "15 March",
+    "12 October",
+    "24 December"
+   ],
+   "answer": 3,
+   "explanation": "24 December. 15 March is World Consumer Rights Day.",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M19-01",
+   "type": "model",
+   "topic": "19_women_empowerment",
+   "question": "Which Article permits special provisions for women and children?",
+   "options": [
+    "Article 16(4)",
+    "Article 15(3)",
+    "Article 21A",
+    "Article 46"
+   ],
+   "answer": 1,
+   "explanation": "Art 15(3).",
+   "article": "Art 15(3)",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M07-05",
+   "type": "model",
+   "topic": "07_fundamental_duties",
+   "question": "Which of these is a Fundamental Duty?",
+   "options": [
+    "To pay taxes",
+    "To develop scientific temper and humanism",
+    "To join the armed forces",
+    "To vote in elections"
+   ],
+   "answer": 1,
+   "explanation": "Art 51A(h). Paying taxes and voting are not listed.",
+   "article": "Art 51A(h)",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M08-05",
+   "type": "model",
+   "topic": "08_dpsp",
+   "question": "Which DPSP is Gandhian in nature?",
+   "options": [
+    "Equal pay for equal work",
+    "Uniform Civil Code",
+    "Promotion of international peace",
+    "Organisation of village panchayats"
+   ],
+   "answer": 3,
+   "explanation": "Art 40 village panchayats is Gandhian.",
+   "article": "Art 40",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M13-03",
+   "type": "model",
+   "topic": "13_local_government",
+   "question": "The three-tier Panchayati Raj system was recommended by:",
+   "options": [
+    "Balwant Rai Mehta Committee",
+    "Sarkaria Commission",
+    "L. M. Singhvi Committee",
+    "Ashok Mehta Committee"
+   ],
+   "answer": 0,
+   "explanation": "Balwant Rai Mehta (1957); Ashok Mehta (1977) proposed two tiers.",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M03-02",
+   "type": "model",
+   "topic": "03_salient_features",
+   "question": "Concurrent List in the Indian Constitution is borrowed from:",
+   "options": [
+    "South Africa",
+    "Canada",
+    "Australia",
+    "Britain"
+   ],
+   "answer": 2,
+   "explanation": "Australia. Canada gave strong Centre and residuary powers.",
+   "article": "7th Schedule",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M06-05",
+   "type": "model",
+   "topic": "06_fundamental_rights",
+   "question": "Which writ is issued to question 'by what authority' a person holds a public office?",
+   "options": [
+    "Quo Warranto",
+    "Mandamus",
+    "Prohibition",
+    "Certiorari"
+   ],
+   "answer": 0,
+   "explanation": "Quo Warranto.",
+   "article": "Art 32, 226",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M14-03",
+   "type": "model",
+   "topic": "14_federalism_centre_state",
+   "question": "Which Article provides for the GST Council?",
+   "options": [
+    "Article 246A",
+    "Article 279A",
+    "Article 280",
+    "Article 268"
+   ],
+   "answer": 1,
+   "explanation": "Art 279A, by the 101st Amendment 2016.",
+   "article": "Art 279A",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M03-04",
+   "type": "model",
+   "topic": "03_salient_features",
+   "question": "The idea of judicial review is taken from:",
+   "options": [
+    "Germany",
+    "Ireland",
+    "USA",
+    "Britain"
+   ],
+   "answer": 2,
+   "explanation": "Judicial review and independence of judiciary came from the US.",
+   "article": "Art 13",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M18-06",
+   "type": "model",
+   "topic": "18_rti",
+   "question": "The constitutional basis of the right to information is in:",
+   "options": [
+    "Article 300A",
+    "Article 32",
+    "Article 21A",
+    "Article 19(1)(a)"
+   ],
+   "answer": 3,
+   "explanation": "Held to be part of freedom of speech and expression.",
+   "article": "Art 19(1)(a)",
+   "difficulty": "medium"
+  },
+  {
+   "id": "M09-05",
+   "type": "model",
+   "topic": "09_union_executive",
+   "question": "The Vice-President of India is the ex-officio Chairman of:",
+   "options": [
+    "Inter-State Council",
+    "Planning Commission",
+    "Rajya Sabha",
+    "Lok Sabha"
+   ],
+   "answer": 2,
+   "explanation": "Art 64.",
+   "article": "Art 64",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M01-02",
+   "type": "model",
+   "topic": "01_constitution_making",
+   "question": "Which Act introduced dyarchy in the provinces?",
+   "options": [
+    "Government of India Act 1919",
+    "Government of India Act 1935",
+    "Charter Act 1833",
+    "Indian Councils Act 1909"
+   ],
+   "answer": 0,
+   "explanation": "The Montagu–Chelmsford reforms (GoI Act 1919) divided provincial subjects into transferred and reserved.",
+   "article": "-",
+   "difficulty": "easy"
+  },
+  {
+   "id": "M06-03",
+   "type": "model",
+   "topic": "06_fundamental_rights",
+   "question": "Right to Education for children aged 6–14 is under:",
+   "options": [
+    "Article 51A",
+    "Article 21A",
+    "Article 24",
+    "Article 45"
+   ],
+   "answer": 1,
+   "explanation": "Art 21A, inserted by the 86th Amendment 2002.",
+   "article": "Art 21A",
+   "difficulty": "easy"
+  }
+ ]
+}
