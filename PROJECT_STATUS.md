@@ -61,4 +61,4 @@ Not started: website, PDF generation.
 - Mind map uses Mermaid text, not an interactive diagram.
 
 ## GitHub
-Local repository only. No remote configured; nothing pushed.
+Pushed to https://github.com/SharveenK/TNPSC-general-studies-polity (branch main).
